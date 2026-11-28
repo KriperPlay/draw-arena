@@ -86,3 +86,5 @@ func _physics_process(delta: float) -> void:
 	else:
 		$AnimationPlayer.play("walk")
 	move_and_slide()
+	print($CollisionShape2D.global_position.x)
+	print($CollisionShape2D.global_position.y)
