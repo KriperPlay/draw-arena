@@ -13,6 +13,7 @@ var tm:bool = true
 
 func GetAttack(damage: int):
 	health -= damage
+	if health < 0: health = 0
 
 func _hitbox_enter(body):
 	if body is CharacterBody2D:
